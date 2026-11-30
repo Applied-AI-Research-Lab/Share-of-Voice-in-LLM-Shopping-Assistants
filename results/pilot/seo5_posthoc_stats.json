@@ -1,0 +1,91 @@
+{
+  "esci_alignment": {
+    "queries": 20,
+    "picks": 40,
+    "pick_labels": {
+      "E": 36,
+      "S": 3,
+      "I": 1
+    },
+    "per_engine": {
+      "mimo-v2.6-flash": {
+        "E": 17,
+        "S": 2,
+        "I": 1
+      },
+      "minimax-m3.1-flash": {
+        "E": 19,
+        "S": 1
+      }
+    },
+    "candidates_total": 376,
+    "candidate_labels": {
+      "E": 203,
+      "I": 84,
+      "S": 85,
+      "C": 4
+    },
+    "pool_exact_share": 0.5398936170212766,
+    "expected_E_picks_random": 21.65,
+    "p_poisson_binomial_ge_obs": 1.2973439745022514e-08,
+    "label_agreement_between_engines": 0.9,
+    "minority_exact_pools": {
+      "queries": 9,
+      "picks": 18,
+      "labels": {
+        "E": 15,
+        "S": 2,
+        "I": 1
+      }
+    },
+    "queries_with_negation_token": 16
+  },
+  "share_of_voice": {
+    "catalogue_size": 200,
+    "prompts": 50,
+    "valid_picks": 44,
+    "invalid_or_unparseable": [
+      3,
+      5,
+      6,
+      16,
+      20,
+      32
+    ],
+    "invalid_from_zero_keyword_pools": 5,
+    "unique_picked": 32,
+    "never_picked": 168,
+    "max_picks_single_listing": 4,
+    "hhi": 0.040289256198347105,
+    "top5_share": 0.3181818181818182,
+    "gini_over_catalogue": 0.8752272727272727,
+    "random_baseline": {
+      "unique_mean": 39.7299,
+      "unique_sd": 1.7821183995458887,
+      "p_unique_le_obs": 0.0002,
+      "hhi_mean": 0.02741952479338843,
+      "p_hhi_ge_obs": 0.0,
+      "top5_mean": 0.20450227272727275,
+      "p_top5_ge_obs": 0.0001
+    },
+    "pick_reviews_above_pool_median": 33,
+    "pick_rating_above_pool_median": 17,
+    "median_pick_reviews": 49.0,
+    "median_pool_median_reviews": 19.0,
+    "spearman_picks_reviews": [
+      0.22346421237180136,
+      0.00146882788656199
+    ],
+    "spearman_picks_rating": [
+      0.006630270211807345,
+      0.9257609817483481
+    ],
+    "pools_zero_keyword_match": 29,
+    "valid_picks_from_zero_keyword_pools": 24,
+    "rationale_states_no_full_match": 32,
+    "rationale_redirects_off_shelf": 6,
+    "catalogue_price_missing_share": 0.56,
+    "catalogue_mean_rating": 4.156000000000001,
+    "catalogue_median_reviews": 17.5
+  }
+}
