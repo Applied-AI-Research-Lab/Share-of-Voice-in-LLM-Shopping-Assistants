@@ -1,6 +1,6 @@
-# Who Fills the Conversational Shelf? Replication package
+# Share of Voice in LLM Shopping Assistants: replication package
 
-Code, derived data and results for *Who Fills the Conversational Shelf? Seller Levers, Display Order and Share of Voice in LLM Shopping Assistants* (K. I. Roumeliotis, D. Margaris, D. Spiliotopoulos, N. D. Tselikas).
+Code, derived data and results for *Share of Voice in LLM Shopping Assistants: How Ratings, Titles and Position Bias Shape Product Recommendations* (D. Margaris, K. I. Roumeliotis, D. Spiliotopoulos, N. D. Tselikas). Citation metadata are in `CITATION.cff`.
 
 ## Contents
 
@@ -13,11 +13,14 @@ results/
   raw_position.csv           order reversal: 576 recommendations
   raw_noise.csv              noise floor (blank lines, random three-digit labels): 576 recommendations
   raw_esci.csv               relevance alignment with human ESCI labels: 400 picks
+  raw_main_replication.csv   lever manipulation repeated with gpt-oss-120b (Supplementary Text S4): 576 recommendations
   cache_v2.sqlite3           every assistant reply (table cache) and every request attempt (table calls)
   seo5_v2_stats.json         every statistic reported in the paper
   seo5_v2_main_cells.csv     focal share of voice by assistant and cell
   best_version_zeros.json    shelves on which the focal listing (best version, or any version) was never recommended
   pilot/                     pilot study (Supplementary Text S1): its picks and the statistics derived from them
+  review_analyses.json       replication statistics and competitor dominance on the shelves without a focal win
+  clogit_bias_simulation.json  Monte Carlo check of the conditional logit (Supplementary Text S5)
 src/
   ollama_cloud.py            chat request to the Ollama API
   llm_client.py              reply cache, request log, JSON validation and retries
@@ -25,6 +28,9 @@ src/
   run_experiments.py         runs the four designs
   analyze.py                 marginal effects, logit models, position and noise-floor tests, relevance tests, Holm adjustment
   best_version_zeros.py      shelves without a focal recommendation
+  run_replication.py         repeats the lever manipulation with gpt-oss-120b
+  review_analyses.py         analyses of the replication and of competitor dominance
+  clogit_bias_simulation.py  Monte Carlo check of the conditional logit
   pilot/                     pilot scripts and their offline re-analysis
 ```
 
